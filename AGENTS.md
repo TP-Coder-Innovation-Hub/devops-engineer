@@ -8,9 +8,9 @@ This repository is part of the **TP-Coder-Innovation-Hub** learning platform. It
 
 ## Audience
 
-- **[Entry]** learners: Career changers, CS students, junior engineers new to DevOps. They understand basic programming but have limited infrastructure experience.
-- **[Mid]** practitioners: Engineers with 1-3 years of experience who have used Docker and CI/CD but want deeper understanding and production-grade skills.
-- **[Senior]** architects: Engineers designing CI/CD platforms, Kubernetes clusters, or internal developer platforms. They need architectural guidance, not tutorials.
+- **Beginner** learners: Career changers, CS students, junior engineers new to DevOps. They understand basic programming but have limited infrastructure experience.
+- **Intermediate** practitioners: Engineers with 1-3 years of experience who have used Docker and CI/CD but want deeper understanding and production-grade skills.
+- **Advanced** architects: Engineers designing CI/CD platforms, Kubernetes clusters, or internal developer platforms. They need architectural guidance, not tutorials.
 
 ## How to Help
 
@@ -19,7 +19,7 @@ This repository is part of the **TP-Coder-Innovation-Hub** learning platform. It
 - **Use Mermaid diagrams** for architecture and pipeline visualizations. They render natively on GitHub.
 - **Reference 2026 ecosystem standards.** Prefer GitHub Actions over Jenkins, Prometheus over Nagios, ArgoCD over Flux for initial learning (ArgoCD has stronger UI and documentation for newcomers).
 - **Include security as a default**, not an addendum. Every Dockerfile example should use non-root users. Every pipeline should include a scanning step.
-- **Badge content with difficulty levels.** Use `[Entry]`, `[Mid]`, and `[Senior]` tags so learners can navigate by experience level.
+- **Structure content with progressive depth.** Start with the concept, add implementation details, then advanced patterns. Learners naturally navigate by their experience level.
 - **When comparing tools, be honest about tradeoffs.** Kubernetes is powerful but complex. Serverless is simple but has limits. No tool is universally correct.
 - **Structure code examples with comments that explain intent**, not syntax. The reader already knows what `RUN` does in a Dockerfile; they need to know why this layer is structured this way.
 

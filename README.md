@@ -1,7 +1,6 @@
 # DevOps Engineer Fundamentals
 
 > A structured learning path from first pipeline to platform engineering.
-> Badged by level: **[Entry]** for beginners, **[Mid]** for practitioners, **[Senior]** for architects.
 
 ---
 
@@ -66,7 +65,7 @@ Each box is a **gate**: if it fails, the pipeline stops, and the developer gets 
 
 ---
 
-## 3. Version Control and Collaboration `[Entry]`
+## 3. Version Control and Collaboration
 
 Everything in DevOps starts with version control. Not because Git is flashy, but because **if it is not in version control, it does not exist.** Infrastructure code, pipeline definitions, runbooks, configuration -- all of it belongs in a repository.
 
@@ -112,7 +111,7 @@ Tools like `commitizen`, `semantic-release`, and `standard-version` turn this co
 
 ---
 
-## 4. Containerization `[Entry]` `[Mid]`
+## 4. Containerization
 
 Containers solve one fundamental problem: **"it works on my machine" is not a deployment strategy.** A container is a lightweight, immutable artifact that packages your application, its dependencies, and its runtime configuration into a single, portable unit.
 
@@ -200,7 +199,7 @@ A CI pipeline that allows images with known critical CVEs to reach production is
 
 ---
 
-## 5. CI/CD Fundamentals `[Mid]`
+## 5. CI/CD Fundamentals
 
 CI/CD is the automation backbone of DevOps. **Continuous Integration** ensures every change is validated automatically. **Continuous Deployment** ensures validated changes reach users safely and quickly.
 
@@ -312,7 +311,7 @@ jobs:
 
 ---
 
-## 6. Kubernetes: When You Need It `[Mid]` `[Senior]`
+## 6. Kubernetes: When You Need It
 
 Kubernetes (K8s) is the industry standard for container orchestration. It provides automated deployment, scaling, networking, and self-healing for containerized applications. But it is also one of the most complex infrastructure platforms ever built. **Do not adopt it prematurely.**
 
@@ -481,7 +480,7 @@ Helm enables **environment promotion**: the same chart, different values. What c
 
 ---
 
-## 7. Observability and GitOps `[Senior]`
+## 7. Observability and GitOps
 
 You cannot operate what you cannot see. **Observability** is the ability to understand the internal state of a system by examining its external outputs. It rests on three pillars:
 
@@ -574,7 +573,7 @@ With this manifest in place:
 
 ---
 
-## 8. Platform Engineering Trend `[Senior]`
+## 8. Platform Engineering Trend
 
 Platform engineering is the discipline of designing and building toolchains and workflows that enable software engineering organizations to be self-serving. The platform team treats the developer experience as a product.
 
@@ -640,9 +639,9 @@ This guide covered the foundation. Here is where to go deeper:
 
 | Level       | Next Steps                                                              |
 |-------------|-------------------------------------------------------------------------|
-| **[Entry]** | Complete the Version Control and Containerization labs. Deploy your first GitHub Actions pipeline. |
-| **[Mid]**   | Build a multi-stage Docker pipeline with security scanning. Write Kubernetes manifests and Helm charts. |
-| **[Senior]** | Set up ArgoCD with Prometheus + Grafana. Evaluate Backstage for your organization. Implement FinOps in your CI/CD. |
+| **Beginner** | Complete the Version Control and Containerization labs. Deploy your first GitHub Actions pipeline. |
+| **Intermediate**   | Build a multi-stage Docker pipeline with security scanning. Write Kubernetes manifests and Helm charts. |
+| **Advanced** | Set up ArgoCD with Prometheus + Grafana. Evaluate Backstage for your organization. Implement FinOps in your CI/CD. |
 
 ### Recommended Learning Path
 
