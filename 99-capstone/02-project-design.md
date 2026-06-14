@@ -187,7 +187,7 @@ sequenceDiagram
 
 ### 2.1 Frontend Justification
 
-**None to build.** The sample app's static page exists only as a deploy target. The humans' interfaces are GitHub Actions (pipeline state), Grafana (system state), Slack (alerts), and the CLI (interventions). Designing those well *is* the frontend work of this capstone.
+**None to build.** The sample app's static page exists only as a deploy target. The humans' interfaces are GitHub Actions (pipeline state), Grafana (system state), Slack (alerts), and the CLI (interventions). Designing those well *is* the frontend work of this workshop.
 
 ### 2.2 Grafana Dashboard Design (provisioned as code — FR-5)
 
