@@ -1,6 +1,6 @@
 # Workshop Design: 3-Tier Kubernetes Deployment + CI/CD Pipeline
 
-> Companion to [01-capstone-spec.md](./01-capstone-spec.md). This is an **infrastructure capstone**: there is no app frontend to design and no REST API to invent. The contracts here are the pipeline workflow, the Helm values schema, the Kubernetes resource set, and the alerting rules. The application being deployed is deliberately boring — the pipeline is the product.
+> Companion to [01-workshop-spec.md](./01-workshop-spec.md). This is an **infrastructure workshop**: there is no app frontend to design and no REST API to invent. The contracts here are the pipeline workflow, the Helm values schema, the Kubernetes resource set, and the alerting rules. The application being deployed is deliberately boring — the pipeline is the product.
 
 ## Design Notes (read first)
 
