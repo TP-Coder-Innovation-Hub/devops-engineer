@@ -1,4 +1,4 @@
-# Capstone: 3-Tier Kubernetes Deployment + CI/CD Pipeline
+# Workshop: 3-Tier Kubernetes Deployment + CI/CD Pipeline
 
 ## Business Context
 
