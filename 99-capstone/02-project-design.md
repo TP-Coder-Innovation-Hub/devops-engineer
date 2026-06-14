@@ -342,7 +342,7 @@ INSERT INTO messages (name, text, created_at) VALUES
 
 | Drill | Setup | Expected outcome |
 |---|---|---|
-| **#1 Bad deploy → rollback** | branch `drill/bad-release`: handler returns 500 on `/api/messages` (env flag `FAIL_MODE=true` in values) | staging smoke test fails → auto-rollback; merged to main without smoke (simulated bypass): `HighErrorRate` fires within ~6 min → Slack → manual `helm rollback` < 2 min, alert resolves. Screen-record this — it's the capstone demo |
+| **#1 Bad deploy → rollback** | branch `drill/bad-release`: handler returns 500 on `/api/messages` (env flag `FAIL_MODE=true` in values) | staging smoke test fails → auto-rollback; merged to main without smoke (simulated bypass): `HighErrorRate` fires within ~6 min → Slack → manual `helm rollback` < 2 min, alert resolves. Screen-record this — it's the workshop demo |
 | **#2 Vulnerable image → gate** | branch `drill/vulnerable-base`: Dockerfile `FROM debian:10` (old, known CVEs) | Trivy job fails with CRITICAL findings; image never reaches GHCR; PR shows red security gate |
 
 | Seeded scenario | What it proves |
